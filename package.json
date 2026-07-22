@@ -1,0 +1,18 @@
+{
+  "name": "stumanage-android",
+  "version": "1.0.0",
+  "description": "StuManage Android App - Capacitor wrapper for the Next.js web app",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'No build step needed - using remote URL'",
+    "cap:sync": "npx cap sync",
+    "cap:open": "npx cap open android"
+  },
+  "author": "StuManage",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/android": "^8.4.2",
+    "@capacitor/cli": "^8.4.2",
+    "@capacitor/core": "^8.4.2"
+  }
+}
